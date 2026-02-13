@@ -66,7 +66,7 @@ setup(
         # These packages are major-version-0. Keep upper bounds on upcoming minor versions (which could have breaking changes)
         # and check compatibility / bump in each new minor version of dbt-core.
         "pathspec>=0.9,<0.12",
-        "sqlparse>=0.2.3,<0.5",
+        "sqlparse>=0.2.3,<0.6",
         # ----
         # These are major-version-0 packages also maintained by dbt-labs. Accept patches.
         "dbt-extractor~=0.5.0",
